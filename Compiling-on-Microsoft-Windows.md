@@ -27,12 +27,12 @@ To download the source code you need to run the following command:
 git clone http://github.com/MCPI-Revival/Ninecraft --recursive
 ```
 # Compilation
-- Open a command line window in the directory of the downloaded source code or use the `cd` command to change the directory in an existing command line window
-- If you are using MinGW or LLVM-MinGW run the following command:
+Open a command line window in the directory of the downloaded source code or use the `cd` command to change the directory in an existing command line window and run on of the following commands:
+- For MinGW or LLVM-MinGW:
 ```
 .\compile.bat
 ```
-- If you are using the Visual Studio 2022 Build Tools run the following command:
+- For the Visual Studio 2022 Build Tools:
 ```
 .\compile-msvc.bat
 ```
@@ -44,7 +44,7 @@ After the compilation has successfully finished you'll be able to run the execut
 ```
 .\build-win32\ninecraft\ninecraft.exe
 ```
-- For Visual Studio 2022 Build Tools:
+- For the Visual Studio 2022 Build Tools:
 ```
 .\build-win32\ninecraft\Debug\ninecraft.exe
 ```
