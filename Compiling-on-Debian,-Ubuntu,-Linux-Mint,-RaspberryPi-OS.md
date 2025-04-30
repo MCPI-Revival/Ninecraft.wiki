@@ -39,7 +39,6 @@ make build-arm
 ```
 # Final Notes
 After the compilation has successfully finished you'll be able to run the executable with one of the following commands that match your architecture:
-```
 - For x86_64 (amd64) and x86 (i386):
 ```
 ./build-i686/ninecraft/ninecraft
