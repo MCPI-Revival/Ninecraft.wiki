@@ -1,4 +1,4 @@
-# Dependencies
+# Getting The Dependencies
 To compile Ninecraft, you'll need either MinGW(i686), LLVM-MinGW(i686), or the Visual Studio 2022 Build Tools. CMake, Python and Git are also required. 
 <br>
 <br>
