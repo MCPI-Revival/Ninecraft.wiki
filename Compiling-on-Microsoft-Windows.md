@@ -38,6 +38,7 @@ git clone http://github.com/MCPI-Revival/Ninecraft --recursive
 ```
 # Final Notes
 - After the compilation has successfully finished you'll be able to run the executable with one of the following commands:
+<br>
 For MinGW or LLVM-MinGW:
 ```
 .\build-win32\ninecraft\ninecraft.exe
