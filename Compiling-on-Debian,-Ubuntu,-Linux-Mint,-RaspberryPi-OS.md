@@ -47,7 +47,7 @@ After the compilation has successfully finished you'll be able to run the execut
 ```
 ./build-arm/ninecraft/ninecraft
 ```
-To play the game you need to extract the x86 or ARM apk file of your desired version in the directory that you are running the game from. To do this you can either using any archiver program of your choice or use the following command (replace "/path/to/your/apk" with the actual path):
+To play the game you need to extract the x86 (For x86 & x86_64) or ARM (For ARM & ARM64) apk file of your desired version in the directory that you are running the game from. To do this you can either using any archiver program of your choice or use the following command (replace "/path/to/your/apk" with the actual path):
 ```
 ./tools/extract.sh /path/to/your/apk
 ```
