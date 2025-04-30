@@ -36,5 +36,15 @@ git clone http://github.com/MCPI-Revival/Ninecraft --recursive
 ```
 .\compile-msvc.bat
 ```
-# Finish
-After the compilation has successfully finished you'll be able to find the built executable in a subdirectory of build-win32
+# Final Notes
+- After the compilation has successfully finished you'll be able to run the executable with the following command:
+### MinGW or LLVM
+```
+.\build-win32\ninecraft\ninecraft.exe
+```
+### Visual Studio 2022 Build Tools
+```
+.\build-win32\ninecraft\Debug\ninecraft.exe
+```
+- To run the game you need to extract the correct apk files in the directory your running the game from
+
