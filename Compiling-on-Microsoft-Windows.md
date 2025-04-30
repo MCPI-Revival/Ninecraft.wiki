@@ -48,5 +48,5 @@ After the compilation has successfully finished you'll be able to run the execut
 ```
 .\build-win32\ninecraft\Debug\ninecraft.exe
 ```
-To run the game you need to extract the correct apk files in the directory your running the game from
+To run the game you need to extract the x86 apk file of your desired version in the directory that you are running the game from
 
