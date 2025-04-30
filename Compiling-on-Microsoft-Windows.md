@@ -16,11 +16,11 @@ Here are some useful links:
 <br>
 [Visual Studio 2022 Build Tools](https://visualstudio.microsoft.com/downloads/)
 # Required Actions
-- After installing python, jinja2 must be installed with the following command:
+After installing python, jinja2 must be installed with the following command:
 ```
 pip install jinja2
 ```
-- If you are using MinGW or LLVM-MinGW make sure you've added the path of the extracted archives to your Path environmental variable
+Also, if you are using MinGW or LLVM-MinGW make sure you've added the path of the extracted archives to your Path environmental variable
 # Source Code Download
 To download the source code you need to run the following command:
 ```
