@@ -27,7 +27,7 @@ To download the source code you need to run the following command:
 git clone http://github.com/MCPI-Revival/Ninecraft --recursive
 ```
 # Compilation
-- Open a command line windows in the directory of the downloaded source code or use the `cd` command to change the directory in an existing command line window
+- Open a command line window in the directory of the downloaded source code or use the `cd` command to change the directory in an existing command line window
 - If you are using MinGW or LLVM-MinGW run the following command:
 ```
 .\compile.bat
