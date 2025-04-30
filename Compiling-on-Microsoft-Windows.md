@@ -37,12 +37,12 @@ git clone http://github.com/MCPI-Revival/Ninecraft --recursive
 .\compile-msvc.bat
 ```
 # Final Notes
-- After the compilation has successfully finished you'll be able to run the executable with the following command:
-### MinGW or LLVM
+- After the compilation has successfully finished you'll be able to run the executable with one of the following commands:
+For MinGW or LLVM-MinGW:
 ```
 .\build-win32\ninecraft\ninecraft.exe
 ```
-### Visual Studio 2022 Build Tools
+For Visual Studio 2022 Build Tools:
 ```
 .\build-win32\ninecraft\Debug\ninecraft.exe
 ```
